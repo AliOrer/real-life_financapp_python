@@ -4,10 +4,10 @@
 
 <!-- CATALOG:START -->
 
-**Total Projects:** `0` · **Total Files:** `0` · **Total Lines:** `0` · **Last Audit:** `07.12.2026 19:27 (TSI)`
+**Total Projects:** `1` · **Total Files:** `1` · **Total Lines:** `0` · **Last Audit:** `07.12.2026 19:34 (TSI)`
 
 | Project | Files | Lines | Audit Status |
 | :--- | :--- | :---: | :--- |
-| *No projects found* | - | - | - |
+| [**p1**](./p1/) | 1 PY | `0` | ⚠️ No README |
 
 <!-- CATALOG:END -->
